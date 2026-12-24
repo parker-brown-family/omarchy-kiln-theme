@@ -1,0 +1,32 @@
+# Kiln: wet concrete grey, near-black, and fire seen through a door.
+# Contrast on the background in brackets.
+mode = "dark"
+
+accent             = "#F08A3C"   # (7.25:1)
+selection          = "#3A3D40"
+muted              = "#74797D"   # (4.12:1)
+background         = "#151617"
+dark_background    = "#1A1B1D"
+darker_background  = "#0D0E0F"
+lighter_background = "#26282A"
+foreground         = "#DCDAD5"   # (12.97:1)
+dark_foreground    = "#A3A5A6"   # (7.33:1)
+light_foreground   = "#E8E6E1"   # (14.53:1)
+bright_foreground  = "#F8F5EF"   # (16.65:1)
+red                = "#E0654A"   # (5.29:1)
+orange             = "#F08A3C"   # (7.25:1)
+yellow             = "#E8B45C"   # (9.59:1)
+green              = "#9DAA92"   # (7.42:1)
+cyan               = "#9DB2B4"   # (8.16:1)
+blue               = "#93A5B8"   # (7.17:1)
+magenta            = "#B89AA6"   # (7.08:1)
+brown              = "#80583E"
+bright_red         = "#F48A70"   # (7.52:1)
+bright_yellow      = "#F6CC84"   # (11.98:1)
+bright_green       = "#BAC6B0"   # (10.17:1)
+bright_cyan        = "#BCCED0"   # (11.11:1)
+bright_blue        = "#B4C3D4"   # (10.09:1)
+bright_magenta     = "#D2B8C2"   # (9.81:1)
+
+hyprland_active_border   = "#F08A3C"
+hyprland_inactive_border = "rgba(3A3D40aa)"
