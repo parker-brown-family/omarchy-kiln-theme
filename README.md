@@ -2,7 +2,7 @@
 
 A dark Omarchy theme in wet concrete grey and one orange: fire seen through a small door.
 
-![A dark hall of domed clay ovens under a moon, with somebody asleep on a pillow in each warm mouth and a small lit city on each roof](preview.png)
+![A dark hall of domed clay houses under a moon, with somebody asleep under a patchwork quilt in each warm doorway and a small lit city on each roof](preview.png)
 
 ## Install
 
@@ -29,10 +29,11 @@ Every app's colours come from [`colors.toml`](colors.toml) through Omarchy's own
 
 ## Backgrounds
 
-There are two pictures so far, and a third is being painted.
+There are three pictures.
 
-- The dreamers' ovens, 1920 by 1088. The dreamers come from H. P. Lovecraft's "The Call of Cthulhu", where people in many countries dream of the same city.
-- The night post, 1920x1088.
+- The dreamers, tucked up in bed, 1920 by 1088. They come from H. P. Lovecraft's "The Call of Cthulhu", where people in many countries dream of the same city.
+- The baker with a tray of clay people, 2048 by 1280.
+- Her hand on his face, with wet clay on it, 2048 by 1280.
 
 They were painted on a laptop with Z-Image-Turbo, an open image model, and finished by hand.
 
