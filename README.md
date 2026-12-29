@@ -2,7 +2,7 @@
 
 A dark Omarchy theme in wet concrete grey and one orange: fire seen through a small door.
 
-![A dark hall of domed clay houses under a moon, with somebody asleep under a patchwork quilt in each warm doorway and a small lit city on each roof](preview.png)
+![A steel robot baker holds a tray of small clay people, with a code file, a file list and a system monitor in dark grey and orange](preview.png)
 
 ## Install
 
