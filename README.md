@@ -2,7 +2,7 @@
 
 A dark Omarchy theme in wet concrete grey and one orange: fire seen through a small door.
 
-![A steel robot baker holds a tray of small clay people, with the palette card and a small system monitor in dark grey and orange](preview.png)
+![A steel robot baker holds a tray of small clay people, with a small Terminal Delight window, the palette card and a system monitor in dark grey and orange](preview.png)
 
 ## Install
 
