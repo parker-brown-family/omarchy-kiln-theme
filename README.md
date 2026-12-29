@@ -4,6 +4,10 @@ A dark Omarchy theme in wet concrete grey and one orange: fire seen through a sm
 
 ![A steel robot baker holds a tray of small clay people, with a small Terminal Delight window, the palette card and a system monitor in dark grey and orange](preview.png)
 
+![The steel baker turns round with the tray of clay people](https://raw.githubusercontent.com/parker-brown-family/omarchy-kiln-theme/643fd3f5f29803990723d5b14271ccb1d2c28bf4/film-1.webp)
+
+The baker opens with this film: the baker turns round with the tray.
+
 ## Install
 
 ```
@@ -36,6 +40,8 @@ There are three pictures.
 - Her hand on his face, with wet clay on it, 2048 by 1280.
 
 They were painted on a laptop with Z-Image-Turbo, an open image model, and finished by hand.
+
+The baker opens with a short film that ends on the still picture. It was made on the same laptop with Wan 2.2, an open video model.
 
 ## Licence
 
